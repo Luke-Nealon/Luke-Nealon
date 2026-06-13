@@ -1,6 +1,6 @@
 ## Hi, I'm Luke 👋
 
-**Digital Innovation executive who still ships.** I'm MD of Digital Innovation at
+**Digital Innovation executive — fluent from boardroom to codebase.** I'm MD of Digital Innovation at
 [Coevolve](https://www.coevolve.com), where I build the products, AI tooling, and systems behind
 a global SD-WAN / SASE managed-services business — and I write a lot of the code myself.
 
